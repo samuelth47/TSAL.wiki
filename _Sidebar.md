@@ -1,6 +1,9 @@
 [[Home]]
 
-[Installing TSAL](https://github.com/samuelth47/TSAL/blob/fix-mac/readmeMacOS.md)
+## Installation
+* [Linux](https://github.com/samuelth47/TSAL/blob/fix-mac/readmeLinux.md)
+* [MacOS](https://github.com/samuelth47/TSAL/blob/fix-mac/readmeMacOS.md)
+* [Windows](https://github.com/samuelth47/TSAL/blob/fix-mac/readmeWindows.md)
 
 ## Examples
 >  .cpp files
