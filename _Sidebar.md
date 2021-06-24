@@ -1,6 +1,6 @@
 [[Home]]
 
-[Installing TSAL]()
+[Installing TSAL](https://github.com/samuelth47/TSAL/blob/fix-mac/readmeMacOS.md)
 
 ## Examples
 >  .cpp files
