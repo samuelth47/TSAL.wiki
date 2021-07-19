@@ -5,6 +5,9 @@
 * [MacOS](https://github.com/samuelth47/TSAL/blob/fix-mac/readmeMacOS.md)
 * [Windows](https://github.com/samuelth47/TSAL/blob/fix-mac/readmeWindows.md)
 
+## Basics
+* [Using TSAL](https://github.com/samuelth47/TSAL/wiki/Using-TSAL)
+
 ## Examples
 >  .cpp files
 
