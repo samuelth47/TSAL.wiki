@@ -6,7 +6,7 @@
 * [Windows](https://github.com/samuelth47/TSAL/blob/fix-mac/readmeWindows.md)
 
 ## Basics
-* [[Building programs]](https://github.com/samuelth47/TSAL/wiki/Building-Programs)
+* [Building programs](https://github.com/samuelth47/TSAL/wiki/Building-Programs)
 * [Using TSAL](https://github.com/samuelth47/TSAL/wiki/Using-TSAL)
 
 ## Examples
