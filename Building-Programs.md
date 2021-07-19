@@ -1,4 +1,4 @@
-***NOTE:*** As of Summer 2021, if you install one of the TSGL packages, the generic `Makefile` will be located in `/usr/include/TSGL_GENERIC_MAKEFILE/`. You can copy over the `Makefile` to your project directory and then follow the videos. 
+***NOTE:*** As of Summer 2021, if you install TSAL, the generic `Makefile` will be located in the main TSAL folder. You can copy over the `Makefile` to your project directory and then follow the videos. 
 
 Linux/Mac:
 
