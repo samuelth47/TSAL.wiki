@@ -1,4 +1,4 @@
-To install TSAL follow the steps based on your operating system:
+To install TSAL, follow the steps in the page based on your operating system:
 
 * [Linux](https://github.com/samuelth47/TSAL/blob/fix-mac/readmeLinux.md)
 * [macOS](https://github.com/samuelth47/TSAL/blob/fix-mac/readmeMacOS.md)
