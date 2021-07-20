@@ -7,7 +7,9 @@
 
 ## Basics
 * [Building programs](https://github.com/samuelth47/TSAL/wiki/Building-Programs)
-* [Using TSAL](https://github.com/samuelth47/TSAL/wiki/Using-TSAL)
+
+## Tutorial
+* [Basics](https://github.com/samuelth47/TSAL/wiki/Using-TSAL)
 
 ## Examples
 >  .cpp files
