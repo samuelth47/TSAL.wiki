@@ -10,6 +10,7 @@
 
 ## Tutorial
 * [Starting off](https://github.com/samuelth47/TSAL/wiki/Using-TSAL)
+* [Threading sound](https://github.com/samuelth47/TSAL/wiki/Threaded-sound)
 
 ## Examples
 >  .cpp files
