@@ -12,7 +12,7 @@ using namespace tsal;
 }
 ~~~
 
-Now we will use the threading nature of TSAL to multithreaded sound. Each synth will get its own thread and play a pitch based on that thread id.
+Now we will use the threading nature of TSAL. Each synth will get its own thread and play a pitch based on that thread id.
 
 ~~~{.cpp}
 #include "tsal.hpp"
@@ -32,7 +32,7 @@ int main() {
 }
 ~~~
 
-Let us add the omp parallel block and use the number of threads provided
+Let's add each synth based on the id using an omp parallel block:
 
 ~~~{.cpp}
 #include "tsal.hpp"
@@ -72,3 +72,53 @@ int main() {
   return 0;
 }
 ~~~
+
+After compiling and running, you should hear a sound playing for a second. You can change the `numThreads` variable to the number of threads you want. To add more flexibility, let's provide the user an option of inputting the desired number of threads as an argument.
+
+~~~{.cpp}
+#include "tsal.hpp"
+#include <omp.h>
+
+using namespace tsal;
+
+int main(int argc, char* argv[]) {
+  int numThreads = (argc == 2) ? atoi(argv[1]) : 2;
+
+  if (numThreads == 0) {
+    std::cout << "\nhello_tsal_threads <num_threads>\n"
+              << "\tnum_threads = the number of threads\n"
+              << std::endl;
+    return 0;
+  }
+      
+  // Create the mixer and array of synths
+  Mixer mixer;
+  std::vector<Synth> synths(numThreads, Synth(&mixer));
+
+  // Setup omp with a number of threads
+  omp_set_num_threads(numThreads);
+
+  // Run the parallel block
+  #pragma omp parallel
+  {
+    int id = omp_get_thread_num();
+
+    // Add the synth to the mixer
+    mixer.add(synths[id]);
+    synths[id].setVolume(.5);
+    
+    // Start playing a pitch based on thread number
+    synths[id].play(C4 + 5 * id);
+
+    // Wait for a second
+    Util::thread_sleep(1000);
+
+    // Stop playing 
+    synths[id].stop();
+  }
+
+  return 0;
+}
+~~~
+
+The above code will take the number of threads as an argument if provided. If not provided it will default to 2 threads.
