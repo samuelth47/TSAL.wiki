@@ -7,7 +7,7 @@ Congrats on installing TSAL! If you have not yet installed TSAL, you can look in
 * Mixer - It is the engine of TSAL. It initializes all the necessary things to start an audio stream. It contains the master channel which other channels and instruments are routed to.
 * Synth - A very basic audio synthesizer. It can only play one note at a time (monophonic), and it can choose from 3 basic waveforms: sine, saw, and square.
 
-Let us start with a basic "Hello WOrld!" application for TSAL
+Let us start with a basic "Hello World!" application for TSAL
 
 Since we will be writing in C++, let's place our #include and using directives:
 
