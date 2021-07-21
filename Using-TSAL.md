@@ -67,3 +67,7 @@ int main() {
 After writing and saving the above code, compile it using `make` and run it using `./hello.cpp`.
 
 You should hear a sound play. To stop it press `<enter>`
+
+Congratulations! You have just made you're first TSAL project!
+
+Next up in [[Multithreading]], we will see how to use threads in TSAL.
