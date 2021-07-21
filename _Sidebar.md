@@ -11,7 +11,7 @@
 ## Tutorial
 * [Starting off](https://github.com/samuelth47/TSAL/wiki/Using-TSAL)
 * [Multithreading](https://github.com/samuelth47/TSAL/wiki/Multithreading)
-* [Using Multiple Notes](https://github.com/samuelth47/TSAL/wiki/Using-Multiple-Notes)
+* [Using Notes](https://github.com/samuelth47/TSAL/wiki/Using-Notes)
 
 ## Examples
 >  .cpp files
