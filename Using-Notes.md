@@ -37,6 +37,9 @@ int main() {
 
 ~~~
 
-The `scaleToNote` takes in `i` which ranges from 0 to 500, and then uses the last two arguments to map 0 to SIZE and notes from C3 to C7. This way it plays a sound of ascending notes from C3 to C7 based on our `i` and `SIZE`.
+The `scaleToNote` takes in `i` which ranges from 0 to 500, and then uses the last two arguments to map 0 to SIZE with notes from C3 to C7. This way it plays a sound of ascending notes from C3 to C7 is based on our `i` and `SIZE`. 
 
+`synth.play` takes in the note we generated and the duration of the sound.
+
+Now that you have learned how to utilize synth and notes, we will look into [[Intro to Multithreading]] in the next tutorial.
 
