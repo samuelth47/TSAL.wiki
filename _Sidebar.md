@@ -11,6 +11,7 @@
 ## Tutorial
 * [Starting off](https://github.com/samuelth47/TSAL/wiki/Using-TSAL)
 * [Using Notes](https://github.com/samuelth47/TSAL/wiki/Using-Notes)
+* [Intro to Multithreading](https://github.com/samuelth47/TSAL/wiki/Intro-to-Multithreading)
 * [Multithreading](https://github.com/samuelth47/TSAL/wiki/Multithreading)
 
 
