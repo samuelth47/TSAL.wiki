@@ -112,3 +112,4 @@ int main(int argc, char* argv[]) {
 ~~~
 
 The above code will take the number of threads as an argument if provided. If not provided it will default to 2 threads. Then uses the thread id to play the corresponding synth through the mixer.
+
